@@ -1,0 +1,10 @@
+{
+  "username": "newUser",
+  "password": "Password123",
+  "height": 180,
+  "currentWeight": null,
+  "targetWeight": 65,
+  "yearsOld" : 28,
+  "gender": "FEMALE",
+  "activityLevel": "SEDENTARY"
+}
